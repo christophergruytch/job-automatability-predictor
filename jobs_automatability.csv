@@ -1,0 +1,51 @@
+job,physical_skill,social_skill,creativity,routine_tasks,data_processing,accountability,automatability
+Data Entry Clerk,1,2,1,9,9,2,92
+Electrician,8,3,4,3,2,6,18
+Registered Nurse,5,9,4,3,2,9,15
+Software Developer,1,3,7,4,8,3,78
+Graphic Designer,1,4,9,2,5,2,65
+Plumber,9,3,3,4,1,5,12
+Customer Service Representative,2,8,2,7,6,4,70
+Therapist,2,9,6,2,1,8,20
+Accountant,1,3,3,8,8,7,55
+Truck Driver,6,2,2,6,1,4,35
+Radiologist,2,4,3,6,7,8,68
+Lawyer,1,7,5,4,6,9,40
+Elementary School Teacher,3,8,6,4,3,7,22
+Cashier,2,5,1,8,5,3,82
+Auto Mechanic,8,3,4,5,2,5,25
+Chef,6,4,7,5,2,4,30
+Architect,2,5,8,3,4,6,45
+Pharmacist,2,6,3,6,5,9,38
+Police Officer,7,7,3,4,3,8,18
+Journalist,2,6,7,4,6,5,58
+Translator,1,3,5,7,8,2,80
+Financial Analyst,1,4,4,6,9,6,72
+Construction Laborer,9,3,2,5,1,3,15
+Dentist,6,7,3,4,2,9,20
+Librarian,2,5,3,6,6,3,48
+Paralegal,1,4,3,7,8,5,75
+Bartender,5,8,4,5,2,3,28
+Airline Pilot,4,5,3,6,4,9,25
+Waiter/Waitress,5,7,2,6,3,3,42
+Surgeon,7,5,4,3,2,10,12
+Market Research Analyst,1,5,5,5,8,4,68
+Welder,8,2,3,6,1,4,22
+Actuary,1,3,3,7,9,6,78
+Carpenter,8,3,5,4,1,4,18
+HR Specialist,2,8,4,5,5,6,50
+Taxi Driver,6,5,2,6,2,4,45
+Veterinarian,5,7,4,4,3,8,22
+Copywriter,1,4,8,4,6,2,70
+Social Worker,3,9,4,3,3,7,18
+Bank Teller,2,6,1,8,6,4,80
+Civil Engineer,3,4,5,4,6,7,40
+Retail Salesperson,3,7,3,5,3,3,48
+Clinical Psychologist,2,9,5,2,2,8,15
+Data Scientist,1,3,6,4,9,4,75
+Firefighter,8,6,3,4,2,8,12
+Administrative Assistant,2,6,3,7,6,4,65
+Musician,3,5,9,3,2,2,35
+Insurance Underwriter,1,3,2,8,8,5,78
+Farmer,7,3,3,5,2,5,28
+Physical Therapist,5,8,4,3,2,7,20
